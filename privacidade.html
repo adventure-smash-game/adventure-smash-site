@@ -24,76 +24,162 @@
 </header>
 <main>
   <h1>Política de privacidade</h1>
-  <p class="lead">Versão de 19 de setembro de 2026 — a mesma que o app mostra na
-  primeira abertura. O Adventure Smash é um jogo online: para funcionar, ele
-  guarda o mínimo necessário no servidor. Esta página diz exatamente o quê,
-  para quê, por quanto tempo e como apagar.</p>
+  <p class="lead">Versão de 3 de dezembro de 2026 — a mesma que o app mostra
+  antes de você jogar. O Adventure Smash é um jogo online: para funcionar, ele
+  guarda dados no servidor. Esta página diz exatamente quais, para quê, com
+  quem, por quanto tempo e como apagar.</p>
 
   <h2>O que é coletado</h2>
   <ul>
-    <li><b>Identificador anônimo do aparelho</b>: um código aleatório criado
-      pelo próprio app na primeira abertura. É a sua conta. Não é o número de
-      série, IMEI nem o ID de publicidade, e não identifica você fora do jogo.</li>
-    <li><b>O nome que você escolher</b> no jogo (apelido público).</li>
-    <li><b>Suas partidas</b>: fase jogada, resultado, jogadas feitas, recompensas
-      e o saldo de moedas/energia da conta.</li>
-    <li><b>Modelo do aparelho, sistema e versão do app</b>, para suporte e
-      correção de erros.</li>
-    <li><b>Endereço IP</b>, registrado pelo servidor a cada conexão, para
-      segurança e prevenção de abuso.</li>
+    <li><b>Conta</b>: o seu <b>e-mail</b>, obrigatório e confirmado por um
+      código que enviamos a ele, e a sua <b>senha</b>, guardada só como hash
+      (bcrypt), nunca em texto. Também um <b>identificador anônimo do
+      aparelho</b>, um código aleatório criado pelo próprio app; não é o número
+      de série, o IMEI nem o ID de publicidade. Se você entrar com o Google
+      (quando a opção estiver disponível), recebemos do Google o identificador
+      da sua conta Google e o seu e-mail.</li>
+    <li><b>O nome que você escolher</b> no jogo. É público: outros jogadores o
+      veem na sala cooperativa, no chat, na lista de amigos e em rankings,
+      quando houver. O nome passa por filtro de palavrões, ofensas e dados de
+      contato.</li>
+    <li><b>Seu jogo</b>: partidas (fase, resultado, jogadas e recompensas),
+      criaturas, inventário, saldo de moedas e energia, invocações, tarefas, o
+      Quadro de Caçadas e as mensagens da equipe na sua caixa (lidas e
+      resgatadas).</li>
+    <li><b>Social</b>: amigos, bloqueios, o seu código de amigo e se você está
+      online, o que só amigos mútuos veem.</li>
+    <li><b>Chat da sala</b>: as mensagens trocadas na sala cooperativa. O
+      servidor não grava a conversa: ela existe só enquanto a sala existe,
+      exceto o trecho que acompanha uma denúncia.</li>
+    <li><b>Suporte e denúncias</b>: o texto que você escreve em sugestões e
+      relatos de problema, com o contexto do aparelho e da partida (versão do
+      app, aparelho, tela e fase); numa denúncia, o ID do jogador denunciado, o
+      motivo e o trecho da conversa. E o registro de moderação da conta
+      (denúncias recebidas, silenciamentos e troca de nome pela equipe).</li>
+    <li><b>Aparelho</b>: modelo, sistema, idioma e versão do app, para suporte
+      e correção de erros.</li>
+    <li><b>Endereço IP</b>, registrado a cada conexão e junto de cada partida,
+      para segurança e prevenção de abuso. Não usamos o IP para saber onde
+      você está.</li>
   </ul>
-  <p>Não pedimos e-mail, telefone, nome real, contatos ou localização. O app
-  não tem anúncios nem SDKs de publicidade ou de análise de terceiros.</p>
+  <p>Não pedimos telefone, nome real, contatos nem localização. O app não tem
+  anúncios nem SDKs de publicidade, de análise ou de relatório de falhas de
+  terceiros, e não há compras com dinheiro real.</p>
 
   <h2>Para que os dados servem</h2>
   <ul>
     <li>Fazer o jogo funcionar: sua conta, seu progresso e suas recompensas
       vivem no servidor.</li>
+    <li>A conta: o e-mail confirma que ela é sua, permite entrar em outro
+      aparelho e recuperar a senha.</li>
     <li>Prevenir trapaça e abuso: as partidas são conferidas no servidor.</li>
-    <li>Atender pedidos de suporte.</li>
+    <li>Atender pedidos de suporte e moderar o chat e os nomes.</li>
     <li>Ajustar a dificuldade e o equilíbrio das fases: relatórios agregados
       por fase, criatura e dia, sem identificar jogadores.</li>
   </ul>
-  <p><b>Nada é vendido nem compartilhado</b> com terceiros para publicidade ou
-  qualquer outro fim. Os dados ficam em servidor contratado da Hostinger,
-  acessível somente pela equipe do jogo, e trafegam sempre criptografados
-  (HTTPS/TLS).</p>
+
+  <h2>Com quem os dados são compartilhados</h2>
+  <p><b>Nada é vendido</b> nem usado para publicidade. Para operar o jogo,
+  estes serviços recebem parte dos dados:</p>
+  <ul>
+    <li><b>Hostinger</b>: o servidor onde tudo fica guardado e o serviço que
+      envia os e-mails de confirmação e de recuperação de senha (recebe o seu
+      e-mail e o código).</li>
+    <li><b>Discord</b>: cada sugestão, relato e denúncia chega à equipe num
+      canal privado do Discord, com o texto, o contexto do aparelho e o começo
+      do seu ID de jogador; na denúncia, também o ID do denunciado, o motivo e
+      o trecho da conversa, com os nomes de quem falou.</li>
+    <li><b>OpenRouter</b>: quando a triagem automática do suporte está ligada,
+      o texto de sugestões e relatos e o contexto do aparelho e da partida vão
+      a um modelo de inteligência artificial pela OpenRouter, para classificar
+      o pedido. Sem o seu ID de jogador e sem o conteúdo das denúncias.</li>
+    <li><b>GitHub</b>: guarda as cópias de segurança do banco, cifradas
+      (AES-256) antes de sair do servidor, num repositório privado; e hospeda
+      este site, que recebe o IP de quem abre as páginas.</li>
+    <li><b>Google</b>: só se você escolher entrar com a conta Google.</li>
+  </ul>
+  <p>Os dados trafegam sempre criptografados (HTTPS/TLS; o e-mail sai por
+  SMTP com SSL).</p>
+
+  <h2>Conversar com outros jogadores</h2>
+  <ul>
+    <li>O chat existe só dentro da sala cooperativa, de até 4 pessoas. Entra
+      quem tem o código da sala ou um convite, o que pode incluir quem você não
+      conhece. Não há chat global, mensagem privada, voz nem imagem.</li>
+    <li>O servidor esconde palavrões, ofensas e dados de contato (site,
+      e-mail, arroba, telefone), aceita uma mensagem a cada 2 segundos, de até
+      200 caracteres, e não grava a conversa.</li>
+    <li>Em cada mensagem você pode <b>denunciar</b>, <b>bloquear</b> (a pessoa
+      deixa de trocar mensagens com você e não entra nas salas que você lidera)
+      ou <b>silenciar</b> só no seu aparelho. O líder da sala pode expulsar.</li>
+    <li>A denúncia guarda o trecho da conversa e vai para a equipe. Denúncias
+      de 3 contas diferentes em 24 horas silenciam a conta por 24 horas, e a
+      equipe pode silenciar contas e trocar nomes ofensivos.</li>
+  </ul>
 
   <h2>Por quanto tempo</h2>
   <ul>
-    <li>Conta e progresso: enquanto a conta existir.</li>
-    <li>Registros técnicos do servidor (logs, com IP): rotacionados
-      automaticamente; dias, não meses.</li>
-    <li>Cópias de segurança do banco: mantidas por até 14 dias e então
-      apagadas. Uma conta excluída pode permanecer nessas cópias até elas
-      expirarem; as cópias só seriam usadas para restaurar o serviço após uma
-      falha, nunca para recriar contas excluídas.</li>
+    <li>Conta, progresso, amigos, pedidos de suporte, caixa de mensagens e
+      registro de moderação: enquanto a conta existir. O IP e o aparelho da
+      última conexão também.</li>
+    <li>Partidas, com o IP: 30 dias depois de encerradas; as não concluídas,
+      90 dias. Uma vitória que entrou num ranking pode ficar até a revisão do
+      ranking terminar.</li>
+    <li>Chat: só enquanto a sala existir.</li>
+    <li>Código de confirmação do e-mail: vale 15 minutos e fica guardado até
+      ser usado ou substituído.</li>
+    <li>Registros técnicos do servidor (logs com IP, ID, nome, e-mail de
+      destino das mensagens enviadas e o começo do texto dos pedidos de
+      suporte): apagados por tamanho, à medida que registros novos entram, sem
+      prazo fixo em dias.</li>
+    <li>Cópias de segurança do banco no servidor: 14 dias. As cópias cifradas
+      fora do servidor mantêm as 14 mais recentes, e as anteriores continuam
+      no histórico do repositório privado, sem prazo. As cópias só seriam
+      usadas para restaurar o serviço após uma falha, nunca para recriar
+      contas excluídas.</li>
+    <li>Registros de operação da equipe (exclusões, moderação e mensagens
+      enviadas), com o ID da conta: sem prazo.</li>
+    <li>Mensagens no Discord da equipe: até a equipe apagá-las.</li>
   </ul>
 
   <h2>Como excluir a conta</h2>
   <p>Pelo próprio app (Opções → Conta → Excluir conta) ou por e-mail — o passo
   a passo está em <a href="excluir-conta.html">excluir conta</a>. A exclusão
-  apaga do servidor a conta e tudo que é dela: nome, monstros, moedas e
-  partidas.</p>
+  apaga do servidor a conta e o que é dela: e-mail, senha, nome, criaturas,
+  moedas, amigos, pedidos de suporte e caixa de mensagens.</p>
+  <p>Fica, pelo tempo dito acima:</p>
+  <ul>
+    <li>o que já foi enviado ao Discord da equipe e à OpenRouter;</li>
+    <li>denúncias feitas por outros jogadores contra você, com o seu ID e o
+      trecho da conversa, e o seu ID no registro de quem você denunciou;</li>
+    <li>seu nome e ID nas partidas cooperativas lideradas por outra pessoa,
+      até elas expirarem;</li>
+    <li>seu ID num ranking, marcado como fora da disputa;</li>
+    <li>anotações internas da equipe feitas a partir dos seus pedidos de
+      suporte;</li>
+    <li>cópias de segurança, logs, registros de operação e uma marca de conta
+      excluída com o ID.</li>
+  </ul>
 
   <h2>Seus direitos (LGPD)</h2>
   <p>A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante acesso,
-  correção e eliminação dos seus dados. Como só guardamos o que está listado
-  acima, o caminho para tudo isso é o mesmo:
+  correção e eliminação dos seus dados, além de informação sobre com quem eles
+  são compartilhados. O caminho para tudo isso é o mesmo:
   <a href="mailto:suporte@adventuresmash.online">suporte@adventuresmash.online</a>,
-  de preferência com o seu <b>ID do jogador</b> (Opções → Conta → Copiar).</p>
+  de preferência a partir do e-mail da conta ou com o seu <b>ID do
+  jogador</b> (Opções → Conta → Copiar).</p>
 
-  <h2>Crianças e adolescentes</h2>
-  <p>O jogo é indicado para maiores de 13 anos, não tem compras nem anúncios e
-  não coleta dados além dos listados. Responsáveis podem pedir a exclusão da
-  conta de um menor pelo mesmo e-mail de suporte.</p>
+  <h2>Idade</h2>
+  <p>O jogo é destinado a maiores de 18 anos e não é dirigido a crianças nem a
+  adolescentes. Se soubermos de uma conta de menor de idade, ela é excluída;
+  responsáveis podem pedir a exclusão pelo mesmo e-mail de suporte.</p>
 
   <h2>Mudanças nesta política</h2>
   <p>Se esta política mudar, a data no topo muda junto e o app pede o aceite
   de novo na abertura seguinte.</p>
 
   <p class="stamp">Controlador: equipe Adventure Smash ·
-  Contato: suporte@adventuresmash.online · Versão: 2026-08-27</p>
+  Contato: suporte@adventuresmash.online · Versão: 2026-12-03</p>
 </main>
 <footer>
   <a href="privacidade.html">Privacidade</a> ·

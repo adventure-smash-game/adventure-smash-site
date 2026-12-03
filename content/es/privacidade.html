@@ -1,8 +1,8 @@
   <h1>Política de privacidad</h1>
-  <p class="lead">Versión del 27 de agosto de 2026 — la misma que la app
-  muestra al abrirse por primera vez. Adventure Smash es un juego en línea:
-  para funcionar, guarda lo mínimo necesario en el servidor. Esta página dice
-  exactamente qué, para qué, por cuánto tiempo y cómo borrarlo.</p>
+  <p class="lead">Versión del 3 de diciembre de 2026 — la misma que la app
+  muestra antes de jugar. Adventure Smash es un juego en línea: para funcionar,
+  guarda datos en el servidor. Esta página dice exactamente cuáles, para qué,
+  con quién, por cuánto tiempo y cómo borrarlos.</p>
 
   <p class="stamp">Esta es una traducción de cortesía. La
   <a href="/privacidade.html">versión en portugués</a> es la que
@@ -10,66 +10,158 @@
 
   <h2>Qué se recopila</h2>
   <ul>
-    <li><b>Identificador anónimo del dispositivo</b>: un código aleatorio que
-      la propia app crea al abrirse por primera vez. Es tu cuenta. No es el
-      número de serie, el IMEI ni el identificador de publicidad, y no te
-      identifica fuera del juego.</li>
-    <li><b>El nombre que elijas</b> en el juego (apodo público).</li>
-    <li><b>Tus partidas</b>: fase jugada, resultado, tiros hechos, recompensas
-      y el saldo de monedas y energía de la cuenta.</li>
-    <li><b>Modelo del dispositivo, sistema y versión de la app</b>, para
+    <li><b>Cuenta</b>: tu <b>correo electrónico</b>, obligatorio y confirmado
+      con un código que te enviamos, y tu <b>contraseña</b>, guardada solo como
+      hash (bcrypt), nunca como texto. También un <b>identificador anónimo del
+      dispositivo</b>, un código aleatorio que crea la propia app; no es el
+      número de serie, el IMEI ni el identificador de publicidad. Si entras con
+      Google (cuando la opción esté disponible), Google nos da el identificador
+      de tu cuenta de Google y tu correo.</li>
+    <li><b>El nombre que elijas</b> en el juego. Es público: otros jugadores lo
+      ven en la sala cooperativa, en el chat, en la lista de amigos y en los
+      rankings, cuando los haya. El nombre pasa por un filtro de groserías,
+      insultos y datos de contacto.</li>
+    <li><b>Tu juego</b>: partidas (fase, resultado, tiros y recompensas),
+      criaturas, inventario, saldo de monedas y energía, invocaciones, tareas,
+      el Tablón de Cacerías y los mensajes del equipo en tu buzón (leídos y
+      reclamados).</li>
+    <li><b>Social</b>: amigos, bloqueos, tu código de amigo y si estás en
+      línea, lo que solo ven los amigos mutuos.</li>
+    <li><b>Chat de la sala</b>: los mensajes intercambiados en la sala
+      cooperativa. El servidor no graba la conversación: existe solo mientras
+      la sala existe, salvo el fragmento que acompaña una denuncia.</li>
+    <li><b>Soporte y denuncias</b>: lo que escribes en sugerencias y reportes
+      de problemas, con el contexto del dispositivo y de la partida (versión de
+      la app, dispositivo, pantalla y fase); en una denuncia, el ID del jugador
+      denunciado, el motivo y el fragmento de la conversación. Y el registro de
+      moderación de la cuenta (denuncias recibidas, silenciamientos y cambios
+      de nombre por el equipo).</li>
+    <li><b>Dispositivo</b>: modelo, sistema, idioma y versión de la app, para
       soporte y corrección de errores.</li>
-    <li><b>Dirección IP</b>, registrada por el servidor en cada conexión, para
-      seguridad y prevención de abuso.</li>
+    <li><b>Dirección IP</b>, registrada en cada conexión y con cada partida,
+      para seguridad y prevención de abuso. No usamos la IP para saber dónde
+      estás.</li>
   </ul>
-  <p>No pedimos correo, teléfono, nombre real, contactos ni ubicación. La app
-  no tiene anuncios ni SDK de publicidad o de análisis de terceros.</p>
+  <p>No pedimos teléfono, nombre real, contactos ni ubicación. La app no tiene
+  anuncios ni SDK de publicidad, de análisis o de informes de fallos de
+  terceros, y no hay compras con dinero real.</p>
 
   <h2>Para qué sirven los datos</h2>
   <ul>
     <li>Hacer funcionar el juego: tu cuenta, tu progreso y tus recompensas
       viven en el servidor.</li>
-    <li>Prevenir trampas y abuso: las partidas se verifican en el
+    <li>La cuenta: el correo confirma que es tuya y permite entrar en otro
+      dispositivo y recuperar la contraseña.</li>
+    <li>Prevenir trampas y abusos: las partidas se comprueban en el
       servidor.</li>
-    <li>Atender solicitudes de soporte.</li>
+    <li>Atender solicitudes de soporte y moderar el chat y los nombres.</li>
     <li>Ajustar la dificultad y el equilibrio de las fases: informes agregados
-      por fase, criatura y día, sin identificar jugadores.</li>
+      por fase, criatura y día, sin identificar a los jugadores.</li>
   </ul>
-  <p><b>Nada se vende ni se comparte</b> con terceros para publicidad ni para
-  ningún otro fin. Los datos están en un servidor contratado a Hostinger,
-  accesible solo por el equipo del juego, y viajan siempre cifrados
-  (HTTPS/TLS).</p>
+
+  <h2>Con quién se comparten los datos</h2>
+  <p><b>Nada se vende</b> ni se usa para publicidad. Para operar el juego,
+  estos servicios reciben parte de los datos:</p>
+  <ul>
+    <li><b>Hostinger</b>: el servidor donde se guarda todo y el servicio que
+      envía los correos de confirmación y de recuperación de contraseña (recibe
+      tu correo y el código).</li>
+    <li><b>Discord</b>: cada sugerencia, reporte de problema y denuncia llega
+      al equipo en un canal privado de Discord, con el texto, el contexto del
+      dispositivo y el inicio de tu ID de jugador; en la denuncia, también el ID
+      del denunciado, el motivo y el fragmento de la conversación, con los
+      nombres de quien habló.</li>
+    <li><b>OpenRouter</b>: cuando la clasificación automática del soporte está
+      activa, el texto de sugerencias y reportes y el contexto del dispositivo
+      y de la partida van a un modelo de inteligencia artificial a través de
+      OpenRouter, para clasificar la solicitud. Sin tu ID de jugador y sin el
+      contenido de las denuncias.</li>
+    <li><b>GitHub</b>: guarda las copias de seguridad de la base de datos,
+      cifradas (AES-256) antes de salir del servidor, en un repositorio
+      privado; y aloja este sitio, que recibe la IP de quien abre sus
+      páginas.</li>
+    <li><b>Google</b>: solo si eliges entrar con tu cuenta de Google.</li>
+  </ul>
+  <p>Los datos viajan siempre cifrados (HTTPS/TLS; el correo sale por SMTP con
+  SSL).</p>
+
+  <h2>Hablar con otros jugadores</h2>
+  <ul>
+    <li>El chat existe solo dentro de la sala cooperativa, de hasta 4 personas.
+      Entra quien tiene el código de la sala o una invitación, lo que puede
+      incluir a personas que no conoces. No hay chat global, mensaje privado,
+      voz ni imagen.</li>
+    <li>El servidor oculta groserías, insultos y datos de contacto (sitio,
+      correo, arroba, teléfono), acepta un mensaje cada 2 segundos, de hasta
+      200 caracteres, y no graba la conversación.</li>
+    <li>En cada mensaje puedes <b>denunciar</b>, <b>bloquear</b> (la persona
+      deja de intercambiar mensajes contigo y no entra en las salas que
+      lideras) o <b>silenciar</b> solo en tu dispositivo. El líder de la sala
+      puede expulsar.</li>
+    <li>La denuncia guarda el fragmento de la conversación y va al equipo.
+      Denuncias de 3 cuentas distintas en 24 horas silencian la cuenta durante
+      24 horas, y el equipo puede silenciar cuentas y cambiar nombres
+      ofensivos.</li>
+  </ul>
 
   <h2>Por cuánto tiempo</h2>
   <ul>
-    <li>Cuenta y progreso: mientras exista la cuenta.</li>
-    <li>Registros técnicos del servidor (logs, con IP): rotados
-      automáticamente; días, no meses.</li>
-    <li>Copias de seguridad de la base de datos: se guardan hasta 14 días y
-      luego se borran. Una cuenta eliminada puede permanecer en esas copias
-      hasta que expiren; las copias solo se usarían para restaurar el servicio
-      tras un fallo, nunca para recrear cuentas eliminadas.</li>
+    <li>Cuenta, progreso, amigos, solicitudes de soporte, buzón y registro de
+      moderación: mientras la cuenta exista. También la IP y el dispositivo de
+      la última conexión.</li>
+    <li>Partidas, con la IP: 30 días después de terminar; las no concluidas,
+      90 días. Una victoria que entró en un ranking puede quedar hasta que
+      termine la revisión del ranking.</li>
+    <li>Chat: solo mientras la sala exista.</li>
+    <li>Código de confirmación del correo: vale 15 minutos y se guarda hasta
+      que se usa o se reemplaza.</li>
+    <li>Registros técnicos del servidor (logs con IP, ID, nombre, correo de
+      destino de los mensajes enviados y el inicio del texto de las solicitudes
+      de soporte): se borran por tamaño, a medida que entran registros nuevos,
+      sin un plazo fijo en días.</li>
+    <li>Copias de seguridad de la base de datos en el servidor: 14 días. Las
+      copias cifradas fuera del servidor conservan las 14 más recientes, y las
+      anteriores siguen en el historial del repositorio privado, sin plazo. Las
+      copias solo se usarían para restaurar el servicio tras un fallo, nunca
+      para recrear cuentas eliminadas.</li>
+    <li>Registros de operación del equipo (eliminaciones, moderación y mensajes
+      enviados), con el ID de la cuenta: sin plazo.</li>
+    <li>Mensajes en el Discord del equipo: hasta que el equipo los borre.</li>
   </ul>
 
   <h2>Cómo eliminar la cuenta</h2>
   <p>Desde la propia app (Opciones, luego Cuenta, luego Eliminar cuenta) o por
   correo — el paso a paso está en <a href="excluir-conta.html">eliminar
-  cuenta</a>. La eliminación borra del servidor la cuenta y todo lo que es
-  suyo: nombre, monstruos, monedas y partidas.</p>
+  cuenta</a>. La eliminación borra del servidor la cuenta y lo que es de ella:
+  correo, contraseña, nombre, criaturas, monedas, amigos, solicitudes de
+  soporte y buzón.</p>
+  <p>Queda, por los plazos indicados arriba:</p>
+  <ul>
+    <li>lo que ya se envió al Discord del equipo y a OpenRouter;</li>
+    <li>las denuncias que otros jugadores hicieron contra ti, con tu ID y el
+      fragmento de la conversación, y tu ID en el registro de a quién
+      denunciaste;</li>
+    <li>tu nombre e ID en partidas cooperativas lideradas por otra persona,
+      hasta que expiren;</li>
+    <li>tu ID en un ranking, marcado como fuera de competición;</li>
+    <li>notas internas del equipo hechas a partir de tus solicitudes de
+      soporte;</li>
+    <li>copias de seguridad, logs, registros de operación y una marca de cuenta
+      eliminada con el ID.</li>
+  </ul>
 
   <h2>Tus derechos (LGPD)</h2>
   <p>La Ley General de Protección de Datos de Brasil (Ley 13.709/2018)
-  garantiza el acceso, la corrección y la eliminación de tus datos. Como solo
-  guardamos lo que está en la lista de arriba, el camino para todo es el
-  mismo:
+  garantiza el acceso, la corrección y la eliminación de tus datos, además de
+  información sobre con quién se comparten. El camino para todo es el mismo:
   <a href="mailto:suporte@adventuresmash.online">suporte@adventuresmash.online</a>,
-  preferiblemente con tu <b>ID de jugador</b> (Opciones, luego Cuenta, luego
-  Copiar).</p>
+  preferiblemente desde el correo de la cuenta o con tu <b>ID de jugador</b>
+  (Opciones, luego Cuenta, luego Copiar).</p>
 
-  <h2>Niños y adolescentes</h2>
-  <p>El juego está indicado para mayores de 13 años, no tiene compras ni
-  anuncios y no recopila datos más allá de los indicados. Los responsables
-  pueden pedir la eliminación de la cuenta de un menor por el mismo correo de
+  <h2>Edad</h2>
+  <p>El juego está destinado a mayores de 18 años y no está dirigido a niños
+  ni a adolescentes. Si sabemos de una cuenta de un menor de edad, se elimina;
+  los padres o tutores pueden pedir la eliminación por el mismo correo de
   soporte.</p>
 
   <h2>Cambios en esta política</h2>
@@ -77,4 +169,4 @@
   la aceptación de nuevo en la siguiente apertura.</p>
 
   <p class="stamp">Responsable: equipo Adventure Smash ·
-  Contacto: suporte@adventuresmash.online · Versión: 2026-09-19</p>
+  Contacto: suporte@adventuresmash.online · Versión: 2026-12-03</p>

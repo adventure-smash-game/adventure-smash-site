@@ -24,10 +24,10 @@
 </header>
 <main>
   <h1>Privacy policy</h1>
-  <p class="lead">Version of 19 September 2026 — the same one the app shows on
-  first launch. Adventure Smash is an online game: to work, it stores the
-  minimum needed on the server. This page says exactly what, what for, for how
-  long and how to erase it.</p>
+  <p class="lead">Version of 3 December 2026 — the same one the app shows
+  before you play. Adventure Smash is an online game: to work, it stores data
+  on the server. This page says exactly which data, what for, with whom, for
+  how long and how to erase it.</p>
 
   <p class="stamp">This is a translation provided for convenience. The
   <a href="/privacidade.html">Portuguese version</a> is the one that
@@ -35,71 +35,157 @@
 
   <h2>What is collected</h2>
   <ul>
-    <li><b>Anonymous device identifier</b>: a random code created by the app
-      itself on first launch. It is your account. It is not the serial number,
-      the IMEI or the advertising ID, and it does not identify you outside the
-      game.</li>
-    <li><b>The name you choose</b> in the game (public nickname).</li>
-    <li><b>Your matches</b>: stage played, result, shots taken, rewards and the
-      account's coin and energy balance.</li>
-    <li><b>Device model, system and app version</b>, for support and bug
-      fixing.</li>
-    <li><b>IP address</b>, recorded by the server on every connection, for
-      security and abuse prevention.</li>
+    <li><b>Account</b>: your <b>e-mail</b>, required and confirmed by a code
+      we send to it, and your <b>password</b>, stored only as a hash (bcrypt),
+      never as text. Also an <b>anonymous device identifier</b>, a random code
+      created by the app itself; it is not the serial number, the IMEI or the
+      advertising ID. If you sign in with Google (when that option is
+      available), Google gives us your Google account identifier and your
+      e-mail.</li>
+    <li><b>The name you choose</b> in the game. It is public: other players
+      see it in the co-op room, in the chat, in the friends list and in
+      rankings, when there are any. The name goes through a filter for
+      profanity, slurs and contact details.</li>
+    <li><b>Your game</b>: matches (stage, result, shots and rewards),
+      creatures, inventory, coin and energy balance, summons, tasks, the Hunt
+      Board and the team's messages in your inbox (read and claimed).</li>
+    <li><b>Social</b>: friends, blocks, your friend code and whether you are
+      online, which only mutual friends see.</li>
+    <li><b>Room chat</b>: the messages exchanged in the co-op room. The server
+      does not record the conversation: it exists only while the room exists,
+      except for the excerpt attached to a report.</li>
+    <li><b>Support and reports</b>: what you write in suggestions and problem
+      reports, with the device and match context (app version, device, screen
+      and stage); in a report about a player, the reported player's ID, the
+      reason and the chat excerpt. And the account's moderation record (reports
+      received, mutes and name changes by the team).</li>
+    <li><b>Device</b>: model, system, language and app version, for support
+      and bug fixing.</li>
+    <li><b>IP address</b>, recorded on every connection and with every match,
+      for security and abuse prevention. We do not use the IP to find out
+      where you are.</li>
   </ul>
-  <p>We do not ask for e-mail, phone, real name, contacts or location. The app
-  has no ads and no third-party advertising or analytics SDKs.</p>
+  <p>We do not ask for phone, real name, contacts or location. The app has no
+  ads and no third-party advertising, analytics or crash-reporting SDKs, and
+  there are no real-money purchases.</p>
 
   <h2>What the data is for</h2>
   <ul>
     <li>Making the game work: your account, your progress and your rewards live
       on the server.</li>
+    <li>The account: the e-mail confirms it is yours and lets you sign in on
+      another device and recover your password.</li>
     <li>Preventing cheating and abuse: matches are checked on the server.</li>
-    <li>Answering support requests.</li>
+    <li>Answering support requests and moderating chat and names.</li>
     <li>Tuning stage difficulty and balance: aggregate reports by stage,
       creature and day, never identifying players.</li>
   </ul>
-  <p><b>Nothing is sold or shared</b> with third parties for advertising or any
-  other purpose. The data sits on a server contracted from Hostinger,
-  reachable only by the game team, and always travels encrypted
-  (HTTPS/TLS).</p>
+
+  <h2>Who the data is shared with</h2>
+  <p><b>Nothing is sold</b> or used for advertising. To run the game, these
+  services receive part of the data:</p>
+  <ul>
+    <li><b>Hostinger</b>: the server where everything is stored and the
+      service that sends the confirmation and password-recovery e-mails (it
+      receives your e-mail and the code).</li>
+    <li><b>Discord</b>: every suggestion, problem report and player report
+      reaches the team in a private Discord channel, with the text, the device
+      context and the start of your player ID; for a player report, also the
+      reported player's ID, the reason and the chat excerpt, with the names of
+      who spoke.</li>
+    <li><b>OpenRouter</b>: when automatic support triage is on, the text of
+      suggestions and problem reports and the device and match context go to
+      an artificial intelligence model through OpenRouter, to classify the
+      request. Without your player ID and without the content of player
+      reports.</li>
+    <li><b>GitHub</b>: keeps the database backups, encrypted (AES-256) before
+      they leave the server, in a private repository; and hosts this site,
+      which receives the IP of whoever opens its pages.</li>
+    <li><b>Google</b>: only if you choose to sign in with your Google
+      account.</li>
+  </ul>
+  <p>Data always travels encrypted (HTTPS/TLS; e-mail goes out over SMTP with
+  SSL).</p>
+
+  <h2>Talking to other players</h2>
+  <ul>
+    <li>Chat exists only inside the co-op room, of up to 4 people. Anyone with
+      the room code or an invite can join, which may include people you do not
+      know. There is no global chat, private message, voice or image.</li>
+    <li>The server hides profanity, slurs and contact details (site, e-mail,
+      handles, phone), accepts one message every 2 seconds, up to 200
+      characters, and does not record the conversation.</li>
+    <li>On each message you can <b>report</b>, <b>block</b> (the person stops
+      exchanging messages with you and cannot join rooms you lead) or
+      <b>mute</b> on your device only. The room leader can kick players.</li>
+    <li>A report keeps the chat excerpt and goes to the team. Reports from 3
+      different accounts within 24 hours mute the account for 24 hours, and the
+      team can mute accounts and change offensive names.</li>
+  </ul>
 
   <h2>For how long</h2>
   <ul>
-    <li>Account and progress: for as long as the account exists.</li>
-    <li>Technical server records (logs, with IP): rotated automatically; days,
-      not months.</li>
-    <li>Database backups: kept for up to 14 days and then erased. A deleted
-      account may remain in those copies until they expire; the copies would
-      only be used to restore the service after a failure, never to recreate
-      deleted accounts.</li>
+    <li>Account, progress, friends, support requests, inbox and moderation
+      record: for as long as the account exists. So are the IP and device of
+      the last connection.</li>
+    <li>Matches, with the IP: 30 days after they end; unfinished ones, 90
+      days. A win that entered a ranking may stay until the ranking review
+      ends.</li>
+    <li>Chat: only while the room exists.</li>
+    <li>E-mail confirmation code: valid for 15 minutes and kept until it is
+      used or replaced.</li>
+    <li>Technical server records (logs with IP, ID, name, recipient e-mail of
+      messages sent and the start of support request text): erased by size,
+      as new records come in, with no fixed number of days.</li>
+    <li>Database backups on the server: 14 days. The encrypted copies outside
+      the server keep the 14 most recent, and older ones remain in the private
+      repository's history, with no time limit. Backups would only be used to
+      restore the service after a failure, never to recreate deleted
+      accounts.</li>
+    <li>Team operation records (deletions, moderation and messages sent), with
+      the account ID: no time limit.</li>
+    <li>Messages in the team's Discord: until the team deletes them.</li>
   </ul>
 
   <h2>How to delete your account</h2>
   <p>From the app itself (Options, then Account, then Delete account) or by
   e-mail — the step by step is in <a href="excluir-conta.html">delete
-  account</a>. Deleting erases from the server the account and everything that
-  belongs to it: name, monsters, coins and matches.</p>
+  account</a>. Deleting erases from the server the account and what belongs to
+  it: e-mail, password, name, creatures, coins, friends, support requests and
+  inbox.</p>
+  <p>What stays, for the periods above:</p>
+  <ul>
+    <li>what was already sent to the team's Discord and to OpenRouter;</li>
+    <li>reports other players made against you, with your ID and the chat
+      excerpt, and your ID in the record of whoever you reported;</li>
+    <li>your name and ID in co-op matches led by someone else, until they
+      expire;</li>
+    <li>your ID in a ranking, marked as out of the running;</li>
+    <li>internal team notes made from your support requests;</li>
+    <li>backups, logs, operation records and a deleted-account marker with the
+      ID.</li>
+  </ul>
 
   <h2>Your rights (LGPD)</h2>
   <p>The Brazilian General Data Protection Law (Law 13.709/2018) guarantees
-  access to, correction of and erasure of your data. As we only keep what is
-  listed above, the path for all of it is the same:
+  access to, correction of and erasure of your data, as well as information on
+  who it is shared with. The path for all of it is the same:
   <a href="mailto:suporte@adventuresmash.online">suporte@adventuresmash.online</a>,
-  preferably with your <b>player ID</b> (Options, then Account, then
-  Copy).</p>
+  preferably from the account's e-mail or with your <b>player ID</b> (Options,
+  then Account, then Copy).</p>
 
-  <h2>Children and teenagers</h2>
-  <p>The game is rated for players over 13, has no purchases and no ads, and
-  collects no data beyond what is listed. Guardians may request the deletion of
-  a minor's account through the same support e-mail.</p>
+  <h2>Age</h2>
+  <p>The game is intended for people 18 and over and is not directed at
+  children or teenagers. If we learn of an account belonging to a minor, it is
+  deleted; parents or guardians can request deletion through the same support
+  e-mail.</p>
 
   <h2>Changes to this policy</h2>
   <p>If this policy changes, the date at the top changes with it and the app
   asks for consent again on the next launch.</p>
 
   <p class="stamp">Controller: Adventure Smash team ·
-  Contact: suporte@adventuresmash.online · Version: 2026-09-19</p>
+  Contact: suporte@adventuresmash.online · Version: 2026-12-03</p>
 </main>
 <footer>
   <a href="privacidade.html">Privacy</a> ·
