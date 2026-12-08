@@ -2,6 +2,16 @@
   "beta": [],
   "dev": [
     {
+      "version": "0.7.13",
+      "build": "bd58e3a",
+      "url": "https://srv1898920.hstgr.cloud:8443/apk/AdventureSmash-0.7.13-dev-bd58e3a-20261208-0154.apk",
+      "file": "AdventureSmash-0.7.13-dev-bd58e3a-20261208-0154.apk",
+      "size_mb": 97.9,
+      "sha256": "2f4f1372798c9ccbfdcdbb167c15e71aa46c59930977f6b9cb252e932bae42ab",
+      "built_at": "2026-12-08T01:54:17Z",
+      "dev": "Juliano"
+    },
+    {
       "version": "0.7.12",
       "build": "56034d3",
       "url": "https://srv1898920.hstgr.cloud:8443/apk/AdventureSmash-0.7.12-dev-56034d3-20260919-1724.apk",
@@ -39,16 +49,6 @@
       "size_mb": 71.9,
       "sha256": "275744a482b38f133a5fef5323a8783435c48c3d179684596b126060397fc69a",
       "built_at": "2026-09-08T09:54:46Z",
-      "dev": "Juliano"
-    },
-    {
-      "version": "0.7.9",
-      "build": "a97b271",
-      "url": "https://srv1898920.hstgr.cloud:8443/apk/AdventureSmash-0.7.9-dev-a97b271-20260906-1727.apk",
-      "file": "AdventureSmash-0.7.9-dev-a97b271-20260906-1727.apk",
-      "size_mb": 71.8,
-      "sha256": "d49f11a833726fd0c12b436c459192d43172fa98d30d070fdf2daf41bf55031f",
-      "built_at": "2026-09-06T17:27:07Z",
       "dev": "Juliano"
     }
   ]
